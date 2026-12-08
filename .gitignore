@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.python-version
+
+# Jupyter
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# LaTeX / build artifacts
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dados pesados / temporários (mantém os .gpkg leves do estudo de caso)
+*.npy
+*.zip
+*.geojson
+mde_sp.npy
+
+# Saídas grandes que não precisam ir para o repo
+outputs/*.html
+!outputs/mapa_interativo.html
